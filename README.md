@@ -1,3 +1,9 @@
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-blue)
+![Python](https://img.shields.io/badge/Python-3.11-yellow)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+
 # ESP32 Firmware Validation Suite
 
 Automated Python test framework for validating ESP32 
