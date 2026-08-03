@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-08-03T14:52:11.728843",
+  "summary": {
+    "total": 6,
+    "passed": 4,
+    "failed": 2,
+    "result": "FAIL"
+  },
+  "tests": [
+    {
+      "test": "Ping Response Time",
+      "passed": false,
+      "details": "Response: 'ERROR:UNKNOWN_CMD' | Expected: 'PONG' | Limit: 100ms",
+      "duration": 52.107810974121094
+    },
+    {
+      "test": "Firmware Version",
+      "passed": true,
+      "details": "Got: 'VERSION:1.0.0' | Expected: 'VERSION:1.0.0'",
+      "duration": 0
+    },
+    {
+      "test": "Memory Health",
+      "passed": true,
+      "details": "Free: 229,012 bytes | Min ever: 224,424 bytes | Threshold: 100,000 bytes",
+      "duration": 0
+    },
+    {
+      "test": "GPIO Control",
+      "passed": true,
+      "details": "HIGH: 'GPIO_SET:PIN=2,VALUE=1' | LOW: 'GPIO_SET:PIN=2,VALUE=0'",
+      "duration": 0
+    },
+    {
+      "test": "WiFi Connectivity",
+      "passed": false,
+      "details": "W (591456) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2",
+      "duration": 0
+    },
+    {
+      "test": "Memory Leak Detection",
+      "passed": true,
+      "details": "Start: 226,860 bytes | End: 226,860 bytes | Drop: 0 bytes",
+      "duration": 0
+    }
+  ]
+}
