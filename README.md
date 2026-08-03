@@ -17,10 +17,25 @@ firmware engineering portfolio.
 - pytest
 - pyserial
 - GitHub Actions
-- ESP32 / ESP-IDF
+- ESP32 / ESP-IDF## Test Results
+- 
+## Test Results
+![Test Results](test_results.png)
+<img width="935" height="455" alt="image" src="https://github.com/user-attachments/assets/2adef4c5-76f9-42c7-802d-a1492918e832" />
+<img width="844" height="329" alt="image" src="https://github.com/user-attachments/assets/4920652d-bc4c-4995-812b-fb46a14a99fb" />
+
+## How to run
+1. Flash firmware to ESP32:
+   idf.py -p COM3 flash
+
+2. Install Python requirements:
+   pip install pyserial
+
+3. Run test suite:
+   python test_suite.py --port COM3
 
 ## Status
-🚧 Active development — projects being added weekly
+Complete !
 
 ## Author
 Krithiga Ramesh — Embedded Firmware Engineer
